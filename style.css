@@ -38,8 +38,11 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 .button-outline { color: #fff; border-color: rgba(255,255,255,.7); background: rgba(0,0,0,.12); }
 .button-outline:hover { background: rgba(255,255,255,.15); }
 
-.hero { position: relative; display: flex; min-height: min(660px, 74vh); align-items: center; padding: 70px max(9vw, 32px); color: #fff; background: linear-gradient(90deg, rgba(28,22,17,.83), rgba(28,22,17,.46) 54%, rgba(28,22,17,.08)), url("assets/papa-pic.webp") center 32% / cover; }
+.hero { position: relative; display: flex; min-height: min(660px, 74vh); align-items: center; overflow: hidden; padding: 70px max(9vw, 32px); color: #fff; background: var(--red-dark); }
+.hero::after { position: absolute; inset: 0; background: linear-gradient(90deg, var(--red-dark) 0%, var(--red-dark) 48%, rgba(112,37,30,.8) 59%, transparent 78%); content: ""; pointer-events: none; }
+.hero-image { position: absolute; top: 0; right: 0; width: min(38%, 500px); height: 100%; object-fit: cover; object-position: center 18%; }
 .hero-content { max-width: 650px; }
+.hero-content, .hero-note { z-index: 1; }
 .eyebrow { margin-bottom: 12px; color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
 .hero .eyebrow { color: var(--gold); }
 .hero h1 { margin-bottom: 19px; font-size: clamp(46px, 6vw, 76px); letter-spacing: -.035em; }
@@ -123,8 +126,11 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
   .site-nav { width: 100%; flex-wrap: wrap; gap: 12px 18px; }
   .site-nav > a:not(.button) { font-size: 12px; }
   .site-nav .button { margin-left: auto; }
-  .hero { min-height: 570px; padding: 65px 26px 130px; background-position: 58% 30%; }
-  .hero-note { right: 22px; bottom: 22px; }
+  .hero { min-height: 0; align-items: stretch; flex-direction: column; padding: 48px 26px 24px; }
+  .hero::after { display: none; }
+  .hero-content { order: 0; }
+  .hero-image { position: relative; top: auto; right: auto; width: min(100%, 350px); height: 350px; align-self: center; order: 1; margin-top: 30px; object-position: center 18%; }
+  .hero-note { position: relative; right: auto; bottom: auto; align-self: flex-end; order: 2; margin-top: 18px; }
   .trust-strip { gap: 15px; padding: 24px; }
   .trust-strip > div { justify-content: flex-start; gap: 8px; }
   .trust-icon { width: 30px; height: 30px; flex: 0 0 30px; font-size: 14px; }
@@ -147,7 +153,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
   .brand { font-size: 15px; }
   .site-nav { gap: 10px 13px; }
   .site-nav .button { min-height: 34px; padding: 7px 11px; font-size: 11px; }
-  .hero { min-height: 520px; }
+  .hero { padding-right: 22px; padding-left: 22px; }
   .hero h1 { font-size: 45px; }
   .hero-copy { font-size: 15px; }
   .trust-strip { grid-template-columns: 1fr; gap: 15px; padding: 22px 30px; }
