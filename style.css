@@ -38,7 +38,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 .button-outline { color: #fff; border-color: rgba(255,255,255,.7); background: rgba(0,0,0,.12); }
 .button-outline:hover { background: rgba(255,255,255,.15); }
 
-.hero { position: relative; display: flex; min-height: min(660px, 74vh); align-items: center; padding: 70px max(9vw, 32px); color: #fff; background: linear-gradient(90deg, rgba(28,22,17,.83), rgba(28,22,17,.46) 54%, rgba(28,22,17,.08)), url("https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=2000&auto=format&fit=crop&q=85") center 48% / cover; }
+.hero { position: relative; display: flex; min-height: min(660px, 74vh); align-items: center; padding: 70px max(9vw, 32px); color: #fff; background: linear-gradient(90deg, rgba(28,22,17,.83), rgba(28,22,17,.46) 54%, rgba(28,22,17,.08)), url("assets/papa-pic.webp") center 32% / cover; }
 .hero-content { max-width: 650px; }
 .eyebrow { margin-bottom: 12px; color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
 .hero .eyebrow { color: var(--gold); }
@@ -123,7 +123,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
   .site-nav { width: 100%; flex-wrap: wrap; gap: 12px 18px; }
   .site-nav > a:not(.button) { font-size: 12px; }
   .site-nav .button { margin-left: auto; }
-  .hero { min-height: 570px; padding: 65px 26px 130px; background-position: 58% center; }
+  .hero { min-height: 570px; padding: 65px 26px 130px; background-position: 58% 30%; }
   .hero-note { right: 22px; bottom: 22px; }
   .trust-strip { gap: 15px; padding: 24px; }
   .trust-strip > div { justify-content: flex-start; gap: 8px; }
